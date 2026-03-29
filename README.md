@@ -1,2 +1,2 @@
 # Python
-This repository contains the logical codes logic based codes of python
+This repository contains the logic based codes of python
